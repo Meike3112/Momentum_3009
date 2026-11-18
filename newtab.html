@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#dce9e4">
+    <title>Focus Momentum</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true"></div>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#main" aria-label="Focus Momentum home">
+          <span class="wordmark-mark" aria-hidden="true">F</span>
+          <span>Focus Momentum</span>
+        </a>
+
+        <form class="background-form" id="background-form">
+          <label class="visually-hidden" for="background-url">Background image URL</label>
+          <input
+            id="background-url"
+            name="background-url"
+            type="url"
+            placeholder="Paste an image URL"
+            autocomplete="url"
+          >
+          <button class="button button-quiet" type="submit">Apply background</button>
+        </form>
+      </header>
+
+      <main id="main" class="dashboard">
+        <section class="focus-section" aria-labelledby="focus-question">
+          <p class="eyebrow">A little intention goes a long way</p>
+          <h1 id="focus-question">What is your main focus today?</h1>
+
+          <form class="focus-form" id="focus-form">
+            <label class="visually-hidden" for="focus-input">Your main focus for today</label>
+            <input
+              id="focus-input"
+              name="focus"
+              type="text"
+              maxlength="160"
+              placeholder="One thing you want to move forward..."
+              autocomplete="off"
+              required
+            >
+            <button class="button button-primary" type="submit">Save focus</button>
+          </form>
+
+          <div class="focus-display" id="focus-display" hidden>
+            <p class="focus-text" id="focus-text"></p>
+            <button class="button button-quiet" id="edit-focus" type="button">Edit focus</button>
+          </div>
+          <p class="status-message" id="focus-status" aria-live="polite"></p>
+        </section>
+
+        <section class="tasks-section" aria-labelledby="tasks-heading">
+          <div class="tasks-heading-row">
+            <div>
+              <p class="eyebrow">Make space for what matters</p>
+              <h2 id="tasks-heading">Today's tasks</h2>
+            </div>
+            <span class="task-count" id="task-count" aria-live="polite">0 tasks</span>
+          </div>
+
+          <form class="task-form" id="task-form">
+            <label class="visually-hidden" for="task-input">New task</label>
+            <input
+              id="task-input"
+              name="task"
+              type="text"
+              maxlength="160"
+              placeholder="Add something you need to do..."
+              autocomplete="off"
+              required
+            >
+            <button class="button button-primary" type="submit">Add task</button>
+          </form>
+
+          <ul class="task-list" id="task-list" aria-label="Today's tasks"></ul>
+          <p class="empty-state" id="empty-state">Your list is clear. Add a task to get started.</p>
+          <p class="status-message" id="task-status" aria-live="polite"></p>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+        <p>One day, one step at a time.</p>
+        <p class="background-status" id="background-status" aria-live="polite"></p>
+      </footer>
+    </div>
+  </body>
+</html>
