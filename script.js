@@ -89,12 +89,12 @@ backgroundForm.addEventListener("submit", async (event) => {
   if (value) {
     try {
       const parsedUrl = new URL(value);
-      if (parsedUrl.protocol !== "https:" && parsedUrl.protocol !== "http:") {
+      if (parsedUrl.protocol !== "https:") {
         throw new Error("Unsupported image URL protocol");
       }
       background = parsedUrl.href;
     } catch {
-      backgroundStatus.textContent = "Enter a valid HTTP or HTTPS image URL.";
+      backgroundStatus.textContent = "Enter a valid HTTPS image URL.";
       backgroundInput.focus();
       return;
     }
@@ -195,7 +195,7 @@ async function initialize() {
     if (typeof saved.background === "string") {
       try {
         const parsedBackground = saved.background ? new URL(saved.background) : null;
-        if (!parsedBackground || ["http:", "https:"].includes(parsedBackground.protocol)) {
+        if (!parsedBackground || parsedBackground.protocol === "https:") {
           applyBackground(parsedBackground ? parsedBackground.href : "");
         }
       } catch {

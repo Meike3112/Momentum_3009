@@ -12,7 +12,7 @@ Students and young professionals who open new tabs throughout the day and want a
 
 1. **Daily focus:** Save one priority, see it prominently on the dashboard, and edit or replace it later.
 2. **To-do list:** Add tasks, mark them complete, and delete them. Completed tasks are visually distinct.
-3. **Custom background:** Apply an HTTP(S) image URL or restore the calm default background. A dark overlay maintains text contrast over photos.
+3. **Custom background:** Apply an HTTPS image URL or restore the calm default background. A dark overlay maintains text contrast over photos.
 
 ## User Stories
 
@@ -28,7 +28,7 @@ Students and young professionals who open new tabs throughout the day and want a
 - Opening a new Chrome tab displays the Focus Momentum dashboard.
 - The user can enter and save a daily focus; it is prominent, editable, and persists after refreshing.
 - The user can add, complete, and delete tasks; completion has a distinct visual style and the list persists after refreshing.
-- The user can apply an HTTP(S) image URL as the background; it persists after refreshing and text remains readable.
+- The user can apply an HTTPS image URL as the background; it persists after refreshing and text remains readable.
 - All three features work without external services, login, or a database.
 - The extension can be installed locally in Chrome as an unpacked extension.
 - The dashboard remains usable at narrow mobile-sized and desktop viewport widths.
