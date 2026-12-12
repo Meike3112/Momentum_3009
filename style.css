@@ -221,6 +221,10 @@ h1 {
   gap: 10px;
 }
 
+.focus-form[hidden] {
+  display: none;
+}
+
 .focus-form input,
 .task-form input {
   height: 48px;
